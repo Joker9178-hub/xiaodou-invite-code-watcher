@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+python/data/
+android/build/
+android/keystore/
+android/*.apk
+android/*.idsig
+*.jks
+*.keystore
+local.properties
+.idea/
+.DS_Store
